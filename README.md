@@ -1,4 +1,4 @@
-# Module 7: Stream Processing
+# Stream Processing
 
 Video: https://www.youtube.com/live/YDUgFeHQzJU
 
